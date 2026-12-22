@@ -1,6 +1,6 @@
 <!-- title: Privacy policy | description: What the {{appName}} app collects, who can see it, who we share it with and how to delete it. -->
 <h1>Privacy policy</h1>
-<p class="effective">Effective {{effectiveDate}}</p>
+<p class="effective">{{effectiveLine}}</p>
 
 <div class="summary">
   <p><strong>The short version</strong></p>
@@ -13,7 +13,7 @@
 </div>
 
 <h2>Who we are</h2>
-<p>{{appName}} is an app for adults in Western New York who want to find people to play tennis with. "We" and "us" in this policy mean the team that runs {{appName}}. You can reach us at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.</p>
+<p>{{appName}} is an app for adults in Western New York who want to find people to play tennis with. {{appName}} is run by {{ownerName}}. "We" and "us" in this policy mean {{ownerName}}. You can reach us at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.</p>
 
 <h2>What we collect</h2>
 <h3>Your account</h3>
@@ -21,6 +21,7 @@
   <li>Your email address, which you use to sign in and which we verify.</li>
   <li>Your password. It is stored in scrambled (hashed) form by our sign-in provider. We cannot read it.</li>
   <li>Your confirmation that you are 18 or older, and when you gave it.</li>
+  <li>That you agreed to the <a href="terms.html">terms of use</a> and this privacy policy when you signed up, which version you agreed to, and when.</li>
 </ul>
 <h3>Your profile</h3>
 <ul>
@@ -39,6 +40,7 @@
   <li>Whether a match was played, if you confirm it.</li>
   <li>People you block.</li>
   <li>Reports you file. A report keeps a copy of the reported text, such as the message or bio.</li>
+  <li>If we remove one of your messages for breaking the <a href="terms.html">terms</a>, we keep its original text as a safety record.</li>
 </ul>
 <h3>Your settings</h3>
 <ul>
@@ -91,11 +93,13 @@
 
 <h2>How long we keep it, and what deletion removes</h2>
 <p>We keep your information for as long as you have an account. You can delete your account in the app at any time. See <a href="delete-account.html">Delete your account</a> for the steps.</p>
-<p>When you delete your account, we delete your sign-in details, your profile, your settings, your claimed spots, your block list, your push notification tokens and your notification settings. Hits you were hosting that have not started yet are cancelled.</p>
+<p>When you delete your account, we delete your sign-in details, your profile, your settings, your claimed spots, your block list, your push notification tokens and your notification settings. We also delete the notes on hits you hosted and the message text on invites you sent. Hits you were hosting that have not started yet are cancelled. Upcoming invites you accepted, and invites still waiting for an answer, are cancelled and the other player is told.</p>
 <p>Some things stay after deletion:</p>
 <ul>
+  <li><strong>Past hits and invites</strong> stay, without your name, so the other players keep their history. The notes and invite messages you wrote are removed.</li>
   <li><strong>Messages you sent</strong> stay in the conversations they belong to, so the other people keep their history. Your name is replaced with "Deleted player".</li>
   <li><strong>Reports</strong> that you filed, or that were filed about you, keep their copy of the reported text, the display name at the time and the account ID. We keep these so that a safety record survives.</li>
+  <li><strong>Messages removed by moderation</strong>: we keep their original text as a safety record.</li>
   <li><strong>If your account was suspended</strong>, we keep a hash of your email address after the account is deleted. A hash is a scrambled, one-way code. We keep it so that the same email address cannot sign up again with a clean record. We do not keep the email address itself.</li>
 </ul>
 
