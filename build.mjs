@@ -6,6 +6,15 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const config = JSON.parse(readFileSync(join(root, 'site.config.json'), 'utf8'));
+
+// effectiveDate is the one place the policy date lives. It stays null until the
+// first outside tester joins; then set it (e.g. "January 5, 2027") and rebuild.
+if (config.effectiveDate !== null && !(typeof config.effectiveDate === 'string' && config.effectiveDate.trim())) {
+  throw new Error('site.config.json: effectiveDate must be a date string or null');
+}
+config.effectiveLine = config.effectiveDate
+  ? `Effective ${config.effectiveDate}`
+  : 'Draft. Not yet in effect. The effective date is set when the app opens to its first outside testers.';
 const pagesDir = join(root, 'src', 'pages');
 const outDir = join(root, 'docs');
 
